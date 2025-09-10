@@ -179,7 +179,7 @@ public class Proyecto {
                                     case 3: // Devolver un préstamo
                                         System.out.print("Ingrese el título del libro a devolver: ");
                                         String libroAEliminar = scanner.nextLine();
-                                        biblioteca.DevolverPrestamo(usuarioActual, libroAEliminar);
+                                        biblioteca.eliminarPrestamo(usuarioActual, libroAEliminar);
                                         break;
                                     case 0: // Volver al menú principal
                                         System.out.println("Regresando al menú...");

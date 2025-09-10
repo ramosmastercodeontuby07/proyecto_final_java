@@ -14,6 +14,8 @@ public class Biblioteca {  // Clase que gestiona los libros, usuarios y préstam
         prestamos = new ArrayList<>();
     }
 
+    
+
     // Métodos Getters y Setters para acceder y modificar los atributos de la biblioteca
     public Map<String, Libro> getLibros() {
         return libros;
